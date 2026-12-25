@@ -11,6 +11,16 @@ export type Note = {
 
 export const notes: Note[] = [
   {
+    slug: "lp20",
+    title: "LP20 Study Notes",
+    desc: "Notes on the paper “On One-Way Functions and Kolmogorov Complexity” by Yanyi Liu and Rafael Pass (2020).",
+    tags: ["Meta-Complexity", "One-Way Functions", "Kolmogorov Complexity"],
+    meta: "PDF · 19 pages",
+    date: "2026",
+    pdf: "/notes/lp20-study-notes.pdf",
+    status: "complete",
+  },
+  {
     slug: "meta-complexity",
     title: "Meta-Complexity Notes",
     desc: "Handwritten notes on MCSP, Kolmogorov complexity, learning theory, and open problems in meta-complexity.",
