@@ -25,7 +25,7 @@ export default function Home() {
         />
         <div className="biography">
           <p className="lead">
-            My current focus in computational complexity is{" "}
+            My current interests in computational complexity center on{" "}
             <span className="term">meta-complexity</span> and its connections to{" "}
             <span className="term">average-case</span> complexity and proof complexity.
           </p>
@@ -39,26 +39,27 @@ export default function Home() {
           <p>
             Beyond complexity theory, I’m also interested in AI safety and AI alignment.
           </p>
-          <dl className="affiliations">
-            <div>
-              <dt>Junior in mathematics at Sun Yat-Sen University</dt>
-              <dd>Advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a></dd>
-            </div>
-            <div>
-              <dt>Research intern at Nanjing University</dt>
-              <dd>Supervised by <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a></dd>
-            </div>
-            <div>
-              <dt>Currently studying <span className="term">meta-complexity</span></dt>
-              <dd>With <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a></dd>
-            </div>
-          </dl>
           <div className="inline-links">
             <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF)">CV</a>
             <a href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={"mailto:" + email}>Email</a>
           </div>
         </div>
+      </section>
+
+      <section className="about" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <p>
+          I’m a junior studying mathematics at Sun Yat-Sen University, where
+          I’m advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a>.
+          I started my degree in 2024 and expect to complete my B.S. in 2028.
+        </p>
+        <p>
+          Since January 2026, I’ve been a research intern at Nanjing University
+          under the supervision of <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a>.
+          I’m currently studying <span className="term">meta-complexity</span> with{" "}
+          <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a>.
+        </p>
       </section>
 
       <section className="chapter" id="notes" aria-labelledby="notes-heading">
@@ -78,22 +79,6 @@ export default function Home() {
           <Link href="/news" className="more">View all news →</Link>
         </div>
         <NewsList limit={2} />
-      </section>
-
-      <section className="chapter" id="about" aria-labelledby="about-heading">
-        <div className="section-heading">
-          <h2 id="about-heading">Background</h2>
-        </div>
-        <dl className="entry-list record">
-          <div className="entry">
-            <dt className="entry-meta">Since Jan 2026</dt>
-            <dd>Research internship, Nanjing University</dd>
-          </div>
-          <div className="entry">
-            <dt className="entry-meta">2024 – 2028</dt>
-            <dd>B.S. in Mathematics, Sun Yat-Sen University <span className="aside">(expected 2028)</span></dd>
-          </div>
-        </dl>
       </section>
 
       {optionalSections.length > 0 && (
