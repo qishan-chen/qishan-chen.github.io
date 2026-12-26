@@ -21,6 +21,8 @@ export default function Home() {
             I’m advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a>.
             I’m also a research intern at Nanjing University under the supervision
             of <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a>.
+            I’m studying <span className="term">meta-complexity</span> with{" "}
+            <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a>.
           </p>
           <p>
             I work on problems in succinct data structures. My broader
