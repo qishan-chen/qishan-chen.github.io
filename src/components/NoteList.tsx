@@ -17,12 +17,15 @@ export default function NoteList({ limit }: { limit?: number }) {
   const Heading = limit ? "h3" : "h2";
   return (
     <ul className="entry-list">
-      {notes.slice(0, limit).map((note) => (
+      {notes.slice(0, limit).map((note, index) => (
         <li key={note.slug}>
           <Link href={`/notes/${note.slug}`} className="entry note-entry">
             <span className="entry-meta">{note.date}</span>
             <div className="note-summary">
-              <Heading>{note.title}</Heading>
+              <div className="note-title">
+                <Heading>{note.title}</Heading>
+                {index === 0 && <span className="kicker">Latest</span>}
+              </div>
               <p>{note.desc}</p>
               {note.status === "draft" && <Updating />}
               {!limit && <NoteTopics note={note} />}

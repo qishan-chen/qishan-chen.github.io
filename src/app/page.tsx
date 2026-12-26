@@ -64,10 +64,7 @@ export default function Home() {
 
       <section className="chapter" id="notes" aria-labelledby="notes-heading">
         <div className="section-heading">
-          <div>
-            <p className="kicker">Latest</p>
-            <h2 id="notes-heading">Study notes</h2>
-          </div>
+          <h2 id="notes-heading">Study notes</h2>
           <Link href="/notes" className="more">Browse all notes →</Link>
         </div>
         <NoteList limit={2} />
