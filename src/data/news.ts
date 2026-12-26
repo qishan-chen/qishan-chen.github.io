@@ -1,7 +1,8 @@
 export const news = [
   {
     date: "2026.8",
-    title: "Visited the Max Planck Institute for Informatics.",
+    title: "Attended the ADFOCS Summer School.",
+    link: "https://www.mpi-inf.mpg.de/departments/algorithms-complexity/adfocs/2026/welcome",
   },
   {
     date: "2026.7",
