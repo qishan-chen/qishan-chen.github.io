@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { NoteTopics, Updating } from "@/components/NoteList";
+import PdfReader from "@/components/PdfReader";
 import type { Note } from "@/data/notes";
 
 export default function NoteView({ note }: { note: Note }) {
@@ -10,20 +11,12 @@ export default function NoteView({ note }: { note: Note }) {
         <h1>{note.title}</h1>
         <p>{note.desc}</p>
         {note.status === "draft" && <Updating />}
-        <NoteTopics note={note} />
-      </header>
-      <div className="reader-tools">
-        <span>{note.date} · {note.meta}</span>
-        <div className="inline-links">
-          <a href={note.pdf} target="_blank" rel="noopener noreferrer">Open ↗</a>
-          <a href={note.pdf} download>Download ↓</a>
+        <div className="note-details">
+          <NoteTopics note={note} />
+          <span className="file-meta">{note.date} · {note.meta}</span>
         </div>
-      </div>
-      <iframe src={`${note.pdf}#view=FitH`} title={note.title} />
-      <p className="reader-help">
-        Trouble viewing?{" "}
-        <a href={note.pdf} target="_blank" rel="noopener noreferrer">Open the PDF in a new tab</a>.
-      </p>
+      </header>
+      <PdfReader key={note.slug} url={note.pdf} title={note.title} />
     </article>
   );
 }

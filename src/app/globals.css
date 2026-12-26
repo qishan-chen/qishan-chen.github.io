@@ -249,11 +249,7 @@ address + .inline-links { margin-top: 1rem; }
 .page-heading > p:not(.updating, .kicker) { font-size: 1.35rem; line-height: 1.45; margin-top: 0.8rem; max-width: 44rem; }
 .archive .note-summary h2 { font-size: 1.5rem; }
 .archive .note-summary p:not(.updating) { font-size: 1.12rem; }
-.reader-tools { border-top: 1px solid var(--rule); justify-content: space-between; flex-wrap: wrap; gap: 0.7rem; padding: 1rem 0; font-size: 0.95rem; }
-.reader-tools a { color: var(--blue); }
-.reader-tools a:hover { color: var(--rust); }
-.reader iframe { width: 100%; height: 80vh; border: 1px solid var(--rule); background: var(--cover); }
-.reader-help { margin-top: 1rem; font: 0.94rem/1.5 var(--ui); color: var(--secondary); text-align: center; }
+.note-details { display: flex; align-items: baseline; justify-content: space-between; gap: 0 1rem; flex-wrap: wrap; }
 
 @media (max-width: 61rem) {
   .introduction { grid-template-columns: 1fr clamp(5rem, 16vw, 9rem); row-gap: 1.2rem; }

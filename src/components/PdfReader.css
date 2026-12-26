@@ -1,0 +1,118 @@
+/* PDF.js sets a global color scheme. The site's own theme takes precedence. */
+html:root:not(.dark) { color-scheme: light; }
+
+.pdf-reader {
+  border: 1px solid var(--rule);
+  background: var(--cover);
+  color: var(--secondary);
+  font: 0.96rem/1.4 var(--ui);
+  font-variant-numeric: lining-nums tabular-nums;
+  isolation: isolate;
+}
+.reader-tools, .pdf-search {
+  padding: 0.5rem 0.85rem;
+  min-height: 3.25rem;
+  gap: 0.8rem;
+  border-bottom: 1px solid var(--hairline);
+}
+.reader-tools .inline-links { margin-left: auto; }
+.reader-tools a, .reader-help a { color: var(--blue); }
+.reader-tools a:hover, .reader-help a:hover { color: var(--rust); }
+.pdf-controls { display: flex; align-items: center; gap: 0.3rem; }
+.pdf-controls + .pdf-controls { border-left: 1px solid var(--hairline); padding-left: 0.8rem; }
+.pdf-controls button {
+  display: grid;
+  place-items: center;
+  min-width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 3px;
+}
+.pdf-controls button:disabled { opacity: 0.35; cursor: default; color: inherit; }
+.pdf-controls button:enabled:hover, .pdf-controls button[aria-expanded=true] {
+  background: color-mix(in srgb, var(--blue) 9%, transparent);
+  color: var(--blue);
+}
+.pdf-controls input {
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 0.17rem 0.4rem;
+  min-width: 0;
+}
+.pdf-paging input { width: 2.6rem; text-align: center; }
+.pdf-paging span { min-width: 2rem; }
+.pdf-zoom button[title="Actual size"] { width: 3.2rem; }
+.pdf-search { background: var(--paper); }
+.pdf-search input { width: 19rem; }
+.pdf-search span { margin: 0 auto 0 0.45rem; white-space: nowrap; }
+.pdf-workspace { position: relative; display: flex; height: clamp(21rem, 80dvh, 75rem); }
+.pdf-workspace[hidden] { display: none; }
+.pdf-stage { position: relative; flex: 1; min-width: 0; }
+.pdf-viewport {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  background: color-mix(in srgb, var(--cover), var(--rule) 12%);
+}
+.pdf-viewport:focus-visible { outline-offset: -2px; }
+.pdf-viewport .pdfViewer { padding-top: 1rem; }
+.pdf-viewport .pdfViewer .page {
+  margin: 0 auto 1rem;
+  border: 0;
+  background-color: white;
+  box-shadow: 0 1px 4px #44351b1f, 0 0 0 1px #44351b10;
+}
+.pdf-navigation {
+  display: flex;
+  flex-direction: column;
+  width: 11.5rem;
+  background: var(--cover);
+  border-right: 1px solid var(--hairline);
+}
+.pdf-nav-tabs { display: flex; justify-content: center; gap: 1.15rem; padding: 0.7rem 0; }
+.pdf-nav-tabs button { padding-block: 0.2rem; border-bottom: 1px solid transparent; }
+.pdf-nav-tabs button[aria-pressed=true] { border-color: var(--blue); color: var(--blue); }
+.pdf-thumbnails, .pdf-outline, .pdf-viewport { scrollbar-color: var(--rule) transparent; scrollbar-width: thin; }
+.pdf-thumbnails, .pdf-outline { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.pdf-thumbnail {
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  padding: 0.45rem 1rem 0.65rem;
+  font-size: 0.9rem;
+}
+.pdf-thumbnail canvas {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  background: white;
+  box-shadow: 0 1px 4px #44351b1f;
+  outline: 1px solid var(--hairline);
+}
+.pdf-thumbnail[aria-current=page] { color: var(--blue); }
+.pdf-thumbnail[aria-current=page] canvas { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pdf-thumbnail:hover canvas { outline-color: var(--rust); }
+.pdf-thumbnail:focus-visible { outline-offset: -2px; }
+.pdf-outline { padding: 0 0.9rem 1rem; font-size: 0.9rem; overflow-wrap: anywhere; }
+.pdf-outline ul ul { padding-left: 0.7rem; border-left: 1px solid var(--hairline); }
+.pdf-outline button, .pdf-outline span { text-align: left; padding-block: 0.3rem; }
+.reader-help { padding: 1.25rem; text-align: center; }
+
+@media (max-width: 53.99rem) {
+  .pdf-navigation { position: absolute; inset: 0 auto 0 0; z-index: 1; box-shadow: 3px 0 8px #44351b10; }
+}
+@media (max-width: 40rem) {
+  .reader-tools { display: grid; grid-template-columns: 1fr auto; gap: 0.4rem 0; padding-inline: 0.45rem; }
+  .reader-tools .inline-links { grid-area: 1 / 2; font-size: 0.9rem; }
+  .pdf-zoom { justify-self: end; }
+  .pdf-controls + .pdf-controls { padding-left: 0; border: 0; }
+  .pdf-controls { gap: 0; }
+  .pdf-controls button { min-width: 1.85rem; }
+  .pdf-zoom button[title="Actual size"] { width: 2.75rem; }
+  .pdf-paging input { width: 2.1rem; padding-inline: 0; }
+  .pdf-paging span { margin-left: 0.25rem; min-width: 1.75rem; }
+  .pdf-search { padding-inline: 0.4rem; }
+}
