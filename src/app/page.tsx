@@ -13,7 +13,7 @@ export default function Home() {
           <p className="eyebrow">Mathematics undergraduate · Sun Yat-Sen University</p>
           <h1 id="name">Qishan Chen</h1>
           <p className="lead">
-            I study theoretical computer science, with a focus on{" "}
+            My current interests lie in computational complexity, including{" "}
             <span className="term">meta-complexity</span>, <span className="term">average-case</span> complexity, and proof complexity.
           </p>
           <p>
@@ -21,7 +21,7 @@ export default function Home() {
             I’m advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a>.
             I’m also a research intern at Nanjing University under the supervision
             of <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a>.
-            I’m studying <span className="term">meta-complexity</span> with{" "}
+            I’m currently studying <span className="term">meta-complexity</span> with{" "}
             <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a>.
           </p>
           <p>
