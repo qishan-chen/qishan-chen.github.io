@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import NewsList from "@/components/NewsList";
 import NoteList from "@/components/NoteList";
@@ -10,33 +11,47 @@ export default function Home() {
   return (
     <>
       <section className="introduction" id="hero" aria-labelledby="name">
-        <div className="biography">
-          <p className="eyebrow">Mathematics undergraduate · Sun Yat-Sen University</p>
+        <div className="profile-heading">
+          <p className="eyebrow">Mathematics undergraduate <span>Sun Yat-Sen University</span></p>
           <h1 id="name">Qishan Chen</h1>
+        </div>
+        <Image
+          className="portrait"
+          src="/qishan-chen.webp"
+          alt="Qishan Chen"
+          width={1138}
+          height={1382}
+          priority
+        />
+        <div className="biography">
           <p className="lead">
-            My current interests lie in computational complexity, with a particular
-            focus on <span className="term">meta-complexity</span> and its connections
-            to <span className="term">average-case</span> complexity and proof complexity.
+            My current interests lie in computational complexity, including{" "}
+            <span className="term">meta-complexity</span>,{" "}
+            <span className="term">average-case</span> complexity, and proof complexity.
           </p>
           <p>
-            I’m a junior studying mathematics at Sun Yat-Sen University, where
-            I’m advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a>.
-            I’m also a research intern at Nanjing University under the supervision
-            of <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a>.
-            I’m currently studying <span className="term">meta-complexity</span> with{" "}
-            <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a>.
-          </p>
-          <p>
-            I’m particularly interested in how <span className="term">meta-complexity</span> can
-            bridge the gap between <span className="term">worst-case</span> and{" "}
-            <span className="term">average-case</span> hardness. One question that
-            fascinates me is whether <span className="term">NP ⊈ BPP</span> implies
-            the existence of <span className="term">one-way</span> functions — the
-            “Holy Grail” of cryptography.
+            I’m drawn to the link between <span className="term">worst-case</span> and{" "}
+            <span className="term">average-case</span> hardness, especially the
+            “Holy Grail” of cryptography — does <span className="term">NP ⊈ BPP</span> imply
+            that <span className="term">one-way</span> functions exist?
           </p>
           <p>
             Beyond complexity theory, I’m also interested in AI safety and AI alignment.
           </p>
+          <dl className="affiliations">
+            <div>
+              <dt>Junior in mathematics at Sun Yat-Sen University</dt>
+              <dd>Advised by <a href="https://hupple.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a></dd>
+            </div>
+            <div>
+              <dt>Research intern at Nanjing University</dt>
+              <dd>Supervised by <a href="https://liumingmou.github.io/" target="_blank" rel="noopener noreferrer">Mingmou Liu</a></dd>
+            </div>
+            <div>
+              <dt>Currently studying <span className="term">meta-complexity</span></dt>
+              <dd>With <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a></dd>
+            </div>
+          </dl>
           <div className="inline-links">
             <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF)">CV</a>
             <a href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
