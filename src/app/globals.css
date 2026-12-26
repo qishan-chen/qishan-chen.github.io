@@ -205,10 +205,8 @@ p.updating { font: italic 1rem/1.45 var(--book); color: var(--green); margin-top
 .topics { display: flex; flex-wrap: wrap; gap: 0.25rem 0; margin-top: 0.8rem; color: var(--blue); font: 0.9rem/1.4 var(--ui); }
 .topics li:not(:last-child)::after { content: "·"; margin-inline: 0.55rem; color: var(--secondary); }
 .news-copy { max-width: 55rem; }
-.aside, .research p, .short-sections p { color: var(--secondary); }
-.research { padding-bottom: 0; }
-.research h3 { font: 0.93rem/1.4 var(--ui); color: var(--green); }
-.research p { max-width: 43rem; }
+.aside, .short-sections p { color: var(--secondary); }
+.record { border-bottom: 0; }
 .short-sections { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem; }
 .short-sections section { border-top: 1px solid var(--rule); padding-top: 1.6rem; }
 .short-sections h2 { font-size: 1.65rem; margin-bottom: 0.8rem; }

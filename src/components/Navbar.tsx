@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { optionalSections } from "@/data/sections";
 import { useTheme } from "./ThemeProvider";
 
 const destinations = [
@@ -10,8 +11,7 @@ const destinations = [
   ["About", "/#about"],
   ["Notes", "/#notes"],
   ["News", "/news"],
-  ["Publications", "/#publications"],
-  ["Talks", "/#talks"],
+  ...optionalSections.map(({ title, id }) => [title, `/#${id}`]),
   ["CV", "/#cv"],
   ["Contact", "/#contact"],
 ];

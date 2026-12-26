@@ -1,6 +1,7 @@
 import Link from "next/link";
 import NewsList from "@/components/NewsList";
 import NoteList from "@/components/NoteList";
+import { optionalSections } from "@/data/sections";
 
 const github = "https://github.com/qishan-chen";
 const email = "chenqsh26@mail2.sysu.edu.cn";
@@ -13,8 +14,9 @@ export default function Home() {
           <p className="eyebrow">Mathematics undergraduate · Sun Yat-Sen University</p>
           <h1 id="name">Qishan Chen</h1>
           <p className="lead">
-            My current interests lie in computational complexity, including{" "}
-            <span className="term">meta-complexity</span>, <span className="term">average-case</span> complexity, and proof complexity.
+            My current interests lie in computational complexity, with a particular
+            focus on <span className="term">meta-complexity</span> and its connections
+            to <span className="term">average-case</span> complexity and proof complexity.
           </p>
           <p>
             I’m a junior studying mathematics at Sun Yat-Sen University, where
@@ -25,9 +27,15 @@ export default function Home() {
             <a href="https://hanlin-ren.github.io/" target="_blank" rel="noopener noreferrer">Hanlin Ren</a>.
           </p>
           <p>
-            I work on problems in succinct data structures. My broader
-            interests include streaming algorithms, graph algorithms, and
-            applications of additive combinatorics in theoretical computer science.
+            I’m particularly interested in how <span className="term">meta-complexity</span> can
+            bridge the gap between <span className="term">worst-case</span> and{" "}
+            <span className="term">average-case</span> hardness. One question that
+            fascinates me is whether <span className="term">NP ⊈ BPP</span> implies
+            the existence of <span className="term">one-way</span> functions — the
+            “Holy Grail” of cryptography.
+          </p>
+          <p>
+            Beyond complexity theory, I’m also interested in AI safety and AI alignment.
           </p>
           <div className="inline-links">
             <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF)">CV</a>
@@ -70,27 +78,18 @@ export default function Home() {
             <dd>B.S. in Mathematics, Sun Yat-Sen University <span className="aside">(expected 2028)</span></dd>
           </div>
         </dl>
-        <div className="entry research">
-          <h3>Other interests</h3>
-          <p>
-            I’ve studied sketching algorithms and discrepancy theory. I’m
-            interested in the intersection of theoretical computer science and
-            artificial intelligence, especially AI for TCS. If you have ideas or
-            advice, I’d be glad to <a href="#contact">hear from you</a>.
-          </p>
-        </div>
       </section>
 
-      <div className="chapter short-sections">
-        <section id="publications">
-          <h2>Publications</h2>
-          <p>No publications yet. I’m currently working on research projects.</p>
-        </section>
-        <section id="talks">
-          <h2>Talks</h2>
-          <p>I’ll share selected lecture notes, slides, and recordings from seminars and course presentations here.</p>
-        </section>
-      </div>
+      {optionalSections.length > 0 && (
+        <div className="chapter short-sections">
+          {optionalSections.map(({ id, title, description }) => (
+            <section key={id} id={id}>
+              <h2>{title}</h2>
+              <p>{description}</p>
+            </section>
+          ))}
+        </div>
+      )}
 
       <div className="chapter short-sections">
         <section id="cv">
