@@ -1,0 +1,24 @@
+TeX Gyre Pagella 2.501 (8 May 2018)
+
+Copyright 2007–2018 for TeX Gyre extensions by B. Jackowski,
+J. M. Nowacki et al. on behalf of TeX Users Groups.
+Vietnamese characters were added by Han The Thanh.
+
+These web fonts are the regular, italic, bold and bold italic faces
+compressed as WOFF2 by the MathFonts project. The WOFF2 files are
+redistributed unchanged. The font authors do not provide support
+for this site's distribution.
+
+Web files and accompanying GUST Font License, README, manifest and history
+https://github.com/fred-wang/MathFonts/tree/9182b146cb64ac1a5e9cb92a09cd79612ca95d1c/TeXGyrePagella
+
+Original OpenType faces from GUST
+https://www.gust.org.pl/projects/e-foundry/tex-gyre/pagella/qpl2_501otf.zip
+
+Original distribution and documentation for this version in TeX Live 2024
+https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final/archive/tex-gyre.tar.xz
+https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final/archive/tex-gyre.doc.tar.xz
+
+The GUST Font License applies the LaTeX Project Public License 1.3c or later.
+See GUST-FONT-LICENSE.txt and LPPL-1.3c.txt.
+https://www.latex-project.org/lppl/lppl-1-3c.txt
