@@ -25,13 +25,14 @@ export default function Home() {
         />
         <div className="biography">
           <p className="lead">
-            My current interests lie in computational complexity, including{" "}
-            <span className="term">meta-complexity</span>,{" "}
-            <span className="term">average-case</span> complexity, and proof complexity.
+            My current focus in computational complexity is{" "}
+            <span className="term">meta-complexity</span> and its connections to{" "}
+            <span className="term">average-case</span> complexity and proof complexity.
           </p>
           <p>
-            I’m drawn to the link between <span className="term">worst-case</span> and{" "}
-            <span className="term">average-case</span> hardness, especially the
+            How can <span className="term">meta-complexity</span> bridge{" "}
+            <span className="term">worst-case</span> and{" "}
+            <span className="term">average-case</span> hardness? I’m drawn to the
             “Holy Grail” of cryptography — does <span className="term">NP ⊈ BPP</span> imply
             that <span className="term">one-way</span> functions exist?
           </p>
