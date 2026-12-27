@@ -119,6 +119,24 @@ a:hover, button:hover { color: var(--rust); text-decoration-color: currentColor;
   border-bottom: 1px solid var(--rule);
 }
 
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  @media not (prefers-reduced-transparency: reduce) {
+    .masthead.is-scrolled {
+      background-color: color-mix(in srgb, var(--cover) 75%, transparent);
+      border-color: color-mix(in srgb, var(--rule) 65%, transparent);
+      -webkit-backdrop-filter: blur(2.5px);
+      backdrop-filter: blur(2.5px);
+    }
+    .masthead.is-scrolled :is(.navigation, .nav-links) {
+      color: color-mix(in srgb, var(--secondary) 55%, var(--ink));
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .masthead { transition: background-color 180ms ease, border-color 180ms ease; }
+}
+
 .navigation, .nav-links, .inline-links, .colophon, .reader-tools {
   display: flex;
   align-items: center;

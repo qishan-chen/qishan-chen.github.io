@@ -19,9 +19,17 @@ const destinations = [
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
   const nav = useRef<HTMLElement>(null);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 8);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -45,7 +53,7 @@ export default function Navbar() {
   }, [open]);
 
   return (
-    <header className="masthead">
+    <header className={scrolled && !open ? "masthead is-scrolled" : "masthead"}>
       <nav className="bound navigation" ref={nav} aria-label="Main">
         <Link className="signature" href="/#hero" onClick={() => setOpen(false)}>
           Qishan Chen
