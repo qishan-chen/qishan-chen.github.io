@@ -27,7 +27,7 @@ export const notes: Note[] = [
     tags: ["Meta-Complexity", "Complexity Theory"],
     meta: "PDF · 43 pages",
     date: "2026",
-    pdf: "/notes/meta-complexity-notes.pdf?v=20261227-22a0985d",
+    pdf: "/notes/meta-complexity-notes.pdf?v=20261228-3a6785c0",
     status: "draft",
   },
   {
