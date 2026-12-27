@@ -25,9 +25,9 @@ export const notes: Note[] = [
     title: "Meta-Complexity Notes",
     desc: "Handwritten notes on MCSP, Kolmogorov complexity, learning theory, and open problems in meta-complexity.",
     tags: ["Meta-Complexity", "Complexity Theory"],
-    meta: "PDF · 13 pages",
+    meta: "PDF · 43 pages",
     date: "2026",
-    pdf: "/notes/meta-complexity-notes.pdf?v=20260831-small-labels",
+    pdf: "/notes/meta-complexity-notes.pdf?v=20261227-46c138a9",
     status: "draft",
   },
   {
